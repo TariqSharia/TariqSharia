@@ -24,13 +24,15 @@ Also experienced with enterprise low-code platforms — **Appian (Certified)** a
 
 ---
 
-### 🚀 What I'm Building
+### 🚀 Projects
+**jobsift** — open-source Python pipeline that pulls remote job posts from many sources, filters and scores them against your own rules, and sends the best to Telegram. Tested, with CI, and free to run on GitHub Actions.
 
-**Tendopost** — a multi-tenant cold-email SaaS. I built the core NestJS backend and designed a pluggable system for sending through multiple providers (including user SMTP), with queued background processing and multi-tenant data modeling. *(Private repository.)*
+**Tendopost**— a multi-tenant cold-email SaaS. I built the core NestJS backend and designed a pluggable system for sending through multiple providers (including user SMTP), with queued background processing and multi-tenant data modeling. *(Private repository.)*
 
-**TFR** — a business website I've built and maintained over 5 years across three rebuilds, ending in a full Laravel application. Sole developer, from requirements to hosting.
+**TFR** — business website I have built and maintained for 5 years, from static pages to a Laravel application.
 🔗 Live: https://future-rize.com
 
+**Image Processing API and MyStore**: TypeScript/Express API and an Angular + Node + PostgreSQL store, both with tests.
 ---
 
 ### 📫 Get in Touch
