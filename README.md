@@ -2,7 +2,7 @@
 
 **Full-stack software developer** with 4+ years building and delivering software end-to-end — from design and architecture to deployment and production support.
 
-I work across the stack with a focus on backend systems. My day-to-day and personal projects span modern web apps, SaaS platforms, and enterprise automation. Most of my production work lives in **private / client repositories**, so the public repos here are mainly experiments and learning projects — the real builds are described below.
+I work across the stack with a focus on backend systems: APIs, integrations, data models and production support. I use AI-assisted development to move faster.
 
 ---
 
@@ -25,14 +25,22 @@ Also experienced with enterprise low-code platforms — **Appian (Certified)** a
 ---
 
 ### 🚀 Projects
-**jobsift** — open-source Python pipeline that pulls remote job posts from many sources, filters and scores them against your own rules, and sends the best to Telegram. Tested, with CI, and free to run on GitHub Actions.
+**Braid**: a workday log for days that overlap. Coding, meetings and helping a colleague are drawn as threads that cross, and each minute is counted once. NestJS, PostgreSQL, Next.js, Docker, in English and Arabic.
+🔗 [Live](https://braid-fw7b.onrender.com) · [Code](https://github.com/TariqSharia/Braid)
 
-**Tendopost**— a multi-tenant cold-email SaaS. I built the core NestJS backend and designed a pluggable system for sending through multiple providers (including user SMTP), with queued background processing and multi-tenant data modeling. *(Private repository.)*
+**Namliyeh**: an offline-first household app for stock, shopping, money and meals, in Arabic and English. My family uses it every day. React, TypeScript, Supabase, PowerSync.
+🔗 [Live](https://namliyeh.pages.dev) · [Code](https://github.com/TariqSharia/namliyeh)
 
-**TFR** — business website I have built and maintained for 5 years, from static pages to a Laravel application.
+**jobsift**: an open-source Python pipeline that pulls remote job posts from many sources, filters and scores them against your own rules, and sends the best to Telegram. Tested, with CI, and free to run on GitHub Actions.
+🔗 [Code](https://github.com/TariqSharia/jobsift)
+
+**Tendopost**: a multi-tenant cold-email SaaS (internship, 2026). I built the core NestJS backend and designed a pluggable system for sending through multiple providers (including user SMTP), with queued background processing and multi-tenant data modeling. *(Private repository.)*
+
+**Future Rize**: a consulting firm's website I have built and maintained for over 5 years, from static pages to a Laravel application.
 🔗 Live: https://future-rize.com
 
 **Image Processing API and MyStore**: TypeScript/Express API and an Angular + Node + PostgreSQL store, both with tests.
+
 ---
 
 ### 📫 Get in Touch
