@@ -35,7 +35,7 @@ A household app for stock, shopping, expenses, meals and expiry reminders, used 
 - Row-level security separates each household's data
 - Barcode scanning, push notifications, and installable on Android and iPhone from the browser
 
-`React` `TypeScript` `Supabase` `PowerSync` | **[Live app](https://namliyeh.pages.dev)** | **[Code](https://github.com/TariqSharia/namliyeh)**
+`React` `TypeScript` `Supabase` `PowerSync` | **[Try the demo](https://namliyeh.pages.dev/demo?lang=en)** (no account needed) | **[Code](https://github.com/TariqSharia/namliyeh)**
 
 ### [jobsift](https://github.com/TariqSharia/jobsift)
 
