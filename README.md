@@ -1,53 +1,85 @@
-# Hi, I'm Tariq Sharia 👋
+# Tariq Sharia
 
-**Full-stack software developer** with 4+ years building and delivering software end-to-end — from design and architecture to deployment and production support.
+**Software Developer** | Integrations, Production Support and Backend | Ramallah, Palestine
 
-I work across the stack with a focus on backend systems: APIs, integrations, data models and production support. I use AI-assisted development to move faster.
+I build, integrate and support enterprise applications. Over more than 4 years I have delivered around 30 applications and change requests for major regional clients, and I own production support for them end to end: from the first report of a problem to its root cause and the fix in the live system.
 
----
+I also design and run my own products. Two of them are live, and their code is public.
 
-### 🛠️ Tech Stack
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tariqsharia/)
+[![Email](https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white)](mailto:t.sharia2000@gmail.com)
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
-Also experienced with enterprise low-code platforms — **Appian (Certified)** and **Kony**.
+> Open to remote roles in **solutions engineering, integration, technical support engineering** and **backend development**.
 
 ---
 
-### 🚀 Projects
-**Braid**: a workday log for days that overlap. Coding, meetings and helping a colleague are drawn as threads that cross, and each minute is counted once. NestJS, PostgreSQL, Next.js, Docker, in English and Arabic.
-🔗 [Live](https://braid-fw7b.onrender.com) · [Code](https://github.com/TariqSharia/Braid)
+## Featured projects
 
-**Namliyeh**: an offline-first household app for stock, shopping, money and meals, in Arabic and English. My family uses it every day. React, TypeScript, Supabase, PowerSync.
-🔗 [Live](https://namliyeh.pages.dev) · [Code](https://github.com/TariqSharia/namliyeh)
+### [Braid](https://github.com/TariqSharia/Braid)
 
-**jobsift**: an open-source Python pipeline that pulls remote job posts from many sources, filters and scores them against your own rules, and sends the best to Telegram. Tested, with CI, and free to run on GitHub Actions.
-🔗 [Code](https://github.com/TariqSharia/jobsift)
+A workday log for days that overlap. Coding, meetings and helping a colleague are drawn as threads that cross, and every minute is counted once.
 
-**Tendopost**: a multi-tenant cold-email SaaS (internship, 2026). I built the core NestJS backend and designed a pluggable system for sending through multiple providers (including user SMTP), with queued background processing and multi-tenant data modeling. *(Private repository.)*
+[![A day in Braid: work, a meeting and helping a colleague drawn as threads that cross](assets/braid.png)](https://braid-fw7b.onrender.com)
 
-**Future Rize**: a consulting firm's website I have built and maintained for over 5 years, from static pages to a Laravel application.
-🔗 Live: https://future-rize.com
+- Database rules protect the data when two requests arrive at the same moment
+- Tested in CI against a real PostgreSQL database
+- English and Arabic, with full right-to-left layout
 
-**Image Processing API and MyStore**: TypeScript/Express API and an Angular + Node + PostgreSQL store, both with tests.
+`NestJS` `PostgreSQL` `Drizzle` `Next.js` `Docker` | **[Live app](https://braid-fw7b.onrender.com)** (free hosting: the first load can take about a minute) | **[Code](https://github.com/TariqSharia/Braid)**
+
+### [Namliyeh](https://github.com/TariqSharia/namliyeh)
+
+A household app for stock, shopping, expenses, meals and expiry reminders, used every day by my own family.
+
+- Works fully offline and syncs between phones
+- Row-level security separates each household's data
+- Barcode scanning, push notifications, and installable on Android and iPhone from the browser
+
+`React` `TypeScript` `Supabase` `PowerSync` | **[Live app](https://namliyeh.pages.dev)** | **[Code](https://github.com/TariqSharia/namliyeh)**
+
+### [jobsift](https://github.com/TariqSharia/jobsift)
+
+A pipeline that reads about 2,000 remote job posts per run from more than ten sources, filters and scores them against your own rules, removes duplicates, and sends the best to Telegram.
+
+- Runs free on GitHub Actions, several times a day
+- Covered by automated tests
+
+`Python` `GitHub Actions` `Telegram` | **[Code](https://github.com/TariqSharia/jobsift)**
+
+### More work
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Nabd](https://github.com/TariqSharia/nabd) | Workout tracker that turns free-text notes into sets, in Arabic and English | React, TypeScript, Supabase |
+| [Future Rize](https://future-rize.com) | Consulting firm website, built and maintained as sole developer for over 5 years | Laravel, JavaScript |
+| Tendopost (private) | Backend of a multi-tenant cold-email SaaS, built during my internship at Proficien in 2026 | NestJS, PostgreSQL, BullMQ, Docker |
+| [Image Processing API](https://github.com/TariqSharia/Image-Processing-API) | Image resizing API with tests | TypeScript, Express |
+| [MyStore](https://github.com/TariqSharia/Mystore-Fullstack) | Full-stack store with tests | Angular, Node.js, PostgreSQL |
+
+<sub>Recent projects are designed and built by me with AI-assisted development.</sub>
 
 ---
 
-### 📫 Get in Touch
+## Technical skills
 
-- 💼 LinkedIn: [linkedin.com/in/tariqsharia](https://www.linkedin.com/in/tariqsharia/)
-- 📧 Email: t.sharia2000@gmail.com
+| Area | Tools |
+| --- | --- |
+| **Integration and support** | REST APIs, SQL, production troubleshooting, root-cause analysis, technical documentation |
+| **Backend** | Node.js, NestJS, Express, BullMQ; also Laravel, FastAPI |
+| **Languages** | TypeScript, JavaScript, SQL; also Python, PHP, C# |
+| **Databases** | PostgreSQL, SQL Server, Oracle, Firebase |
+| **DevOps** | Docker, Nginx, Linux, GitHub Actions |
+| **Frontend** | React, Next.js; also Angular |
+| **Enterprise platforms** | Appian (Senior Certified), Kony |
 
----
+## Experience and education
 
-<sub>Open to interesting problems and new opportunities.</sub>
+- **Software Developer**, Experts Turnkey Solutions, 2022 to present. Enterprise applications, integrations, production support and client contact. I also lead and mentor junior developers.
+- **Software Developer (Internship)**, Proficien, 2026. Backend of Tendopost, from the database schema to deployment.
+- **Trainer and Mentor**, Code for Palestine, 2018 to 2021. Python, React Native and web development.
+- **BSc Computer Science**, Birzeit University, 2022.
+- **Certifications:** Appian Senior Developer (2026), Udacity Full-Stack JavaScript Developer (2026), Udacity Generative AI (2026).
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/tariqsharia/) | [t.sharia2000@gmail.com](mailto:t.sharia2000@gmail.com) | Native Arabic, fluent English
