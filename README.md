@@ -9,7 +9,7 @@ I also design and run my own products. Two of them are live, and their code is p
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tariqsharia/)
 [![Email](https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white)](mailto:t.sharia2000@gmail.com)
 
-> Open to remote roles in **solutions engineering, integration, technical support engineering** and **backend development**.
+> **My strongest work is where software meets the client:** integrating it with their systems, solving critical problems and keeping it running in production. Open to remote engineering roles.
 
 ---
 
