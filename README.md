@@ -19,13 +19,13 @@ I also design and run my own products. Two of them are live, and their code is p
 
 A workday log for days that overlap. Coding, meetings and helping a colleague are drawn as threads that cross, and every minute is counted once.
 
-[![A day in Braid: work, a meeting and helping a colleague drawn as threads that cross](assets/braid.png)](https://braid-fw7b.onrender.com)
+[![A day in Braid: work, a meeting and helping a colleague drawn as threads that cross](assets/braid.png)](https://braid.t-sharia2000.workers.dev)
 
 - Database rules protect the data when two requests arrive at the same moment
 - Tested in CI against a real PostgreSQL database
 - English and Arabic, with full right-to-left layout
 
-`NestJS` `PostgreSQL` `Drizzle` `Next.js` `Docker` | **[Live app](https://braid-fw7b.onrender.com)** (free hosting: the first load can take about a minute) | **[Code](https://github.com/TariqSharia/Braid)**
+`NestJS` `PostgreSQL` `Drizzle` `Next.js` `Docker` | **[Live app](https://braid.t-sharia2000.workers.dev)** | **[Code](https://github.com/TariqSharia/Braid)**
 
 ### [Namliyeh](https://github.com/TariqSharia/namliyeh)
 
